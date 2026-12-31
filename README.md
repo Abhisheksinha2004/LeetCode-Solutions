@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -48,4 +49,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
+## Hash Table
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## String
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
