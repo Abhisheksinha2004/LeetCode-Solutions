@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0502-ipo](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0502-ipo) |
 | [0658-find-k-closest-elements](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/1962-remove-stones-to-minimize-the-total) |
@@ -24,12 +25,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
+| [0502-ipo](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0502-ipo) |
 | [0658-find-k-closest-elements](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
+| [0502-ipo](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0502-ipo) |
 | [0658-find-k-closest-elements](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/1962-remove-stones-to-minimize-the-total) |
@@ -77,5 +80,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0502-ipo](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/0502-ipo) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Abhisheksinha2004/LeetCode-Solutions/tree/master/1962-remove-stones-to-minimize-the-total) |
 <!---LeetCode Topics End-->
